@@ -1,0 +1,7 @@
+target/
+*.vo
+*.vok
+*.vos
+*.glob
+.*.aux
+__pycache__/

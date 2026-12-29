@@ -1,0 +1,15 @@
+[package]
+name = "bb2x5-adder"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "adder"
+path = "src/main.rs"
+
+[dependencies]
+beaver_tm = { path = "tm" }
+
+[profile.release]
+lto = true
+codegen-units = 1

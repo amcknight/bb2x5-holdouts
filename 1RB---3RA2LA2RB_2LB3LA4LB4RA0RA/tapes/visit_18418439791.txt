@@ -1,0 +1,119 @@
+visit 18418439791
+state 0
+rightward 1
+lead 71 20020210102112000212211122011101111221020210110101011200102102212110012
+left M 1
+left D 1 2
+left M 5
+left D 1 1
+left M 3
+left D 1 0
+left M 3
+left D 1 2
+left M 5
+left D 1 0
+left M 5
+left D 1 0
+left M 19
+left D 1 2
+left M 15
+left D 1 2
+left M 26
+left D 1 0
+left M 40
+left D 1 0
+left M 54
+left D 1 1
+left M 105
+left D 1 0
+left M 95
+left D 1 0
+left M 225
+left D 1 0
+left M 222
+left D 1 2
+left M 396
+left D 1 2
+left M 593
+left D 1 1
+left M 933
+left D 1 0
+left M 1469
+left D 1 2
+left M 1953
+left D 1 0
+left M 2990
+left D 1 2
+left M 4558
+left D 1 0
+left M 6693
+left D 1 0
+left M 10486
+left D 1 2
+left M 14962
+left D 1 1
+left M 23416
+left D 1 0
+left M 34508
+left D 1 1
+left M 52196
+left D 1 1
+left M 78528
+left D 1 1
+left M 116363
+left D 1 2
+left M 177487
+left D 1 1
+left M 264238
+left D 1 2
+left M 398253
+left D 1 2
+left M 591316
+left D 1 1
+left M 890778
+left D 1 0
+left M 1339247
+left D 1 2
+left M 2005591
+left D 1 1
+left M 3008075
+left D 1 0
+left M 4513922
+left D 1 1
+left M 6722133
+left D 1 1
+left M 10124238
+left D 1 0
+left M 15282307
+left D 1 0
+left M 23130608
+left D 1 2
+left M 35497150
+left D 1 2
+left M 51316214
+left D 1 1
+left M 76350614
+left D 1 0
+left M 112082509
+left D 1 1
+left M 152839748
+left D 1 2
+left M 221773624
+left D 1 0
+left M 342485853
+left D 1 1
+left M 454776287
+left D 1 2
+left M 454776311
+left D 1 0
+left M 75796052
+left D 1 2
+left M 1364328874
+left D 1 2
+left M 2728657746
+left D 1 1
+left M 12278959860
+left D 1 0
+left M 18418439790
+left D 1 1
+left M 1
