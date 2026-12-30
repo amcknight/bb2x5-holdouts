@@ -1,10 +1,16 @@
 # `1RB---3RA2LA2RB_2LB3LA4LB4RA0RA`
 
-BB(2,5) holdout. Claim: it halts.
+BB(2,5) holdout. It halts.
 
-- **Proved in Rocq:** from configuration C below the machine halts, after at least 2^324,754,193,177 steps.
-- **Not proved:** that the blank tape reaches C. This rests on our accelerated simulator. Nobody else has
-  reproduced it.
+- **Proved earlier by tonerio, in Lean 4, from the blank tape:**
+  [tonerio/bb25-07-halt-certificate](https://github.com/tonerio/bb25-07-halt-certificate), commit `cec2b45`
+  dated 15 December 2026. We learned of it after publishing this folder and have not built it.
+- **This folder** is a second derivation, made without knowledge of that proof: an accelerated simulation
+  from the blank tape to configuration C below, and a Rocq proof that C halts after at least
+  2^324,754,193,177 steps. That the blank tape reaches C is simulated here, not proved.
+- **The two agree.** The last tape of the Lean certificate (`data/exceptions.txt`, cut 162,377,096,645)
+  equals C in everything it lists: 60 runs of `20`, the 59 digits between them and all 56 digits we kept.
+  It does not list the `4 (20)^1` next to the head.
 
 All code here was written and run by Claude (AI). No human has reviewed it.
 
@@ -50,8 +56,9 @@ The simulator (`engine/`, Rust):
   simulates one by one every visit that reads below those runs. The table is sound because run lengths enter
   only as 2^r modulo a power of 3; that argument is on paper and not machine-checked.
 
-Steps: at least 2^324,754,193,177 ≈ 10^(9.776×10^10) in the last visit (proved). Each visit takes about 4
-times the previous one, so the total is of the same order. Not counted exactly.
+Steps: at least 2^324,754,193,177 ≈ 10^(9.776×10^10) in the last visit (proved here). Each visit takes
+about 4 times the previous one, so the total is of the same order. The Lean certificate proves at least
+2^324,754,193,317 steps from the blank tape and estimates 5.34×10^97,760,753,406.
 
 Tape at the halt: about 8.5×10^11 cells. Number of nonzero cells: unknown.
 
@@ -68,9 +75,11 @@ Tape at the halt: about 8.5×10^11 cells. Number of nonzero cells: unknown.
 4. **Rules against step-by-step simulation.** 13,299 small tapes, and the first 10^8 steps from the blank
    tape.
 
+5. **Against the Lean certificate.** Its tape before cut 162,377,096,645 against C, as above.
+
 ## Not checked
 
-- Independent reproduction.
+- We have not built the Lean proof.
 - The simulator's rules are tested, not proved. The run applies them over 1.6×10^11 visits.
 - The exact step count and the number of nonzero cells.
 
